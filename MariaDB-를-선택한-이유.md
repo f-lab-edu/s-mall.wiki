@@ -13,4 +13,5 @@ MariaDB가 MySQL보다 좋은점
   - 디스크 액세스, 조인 작업, 서브쿼리 등에 대해 여러 쿼리 최적화를 적용하여 성능 향상
 
 [Why MariaDB ](https://mariadb.com/ko/resources/blog/why-should-you-migrate-from-mysql-to-mariadb/)
+
 [MariaDB vs MySQL - Features](https://mariadb.com/kb/en/mariadb-vs-mysql-features/#title-mariadb-versus-mysql-features)
