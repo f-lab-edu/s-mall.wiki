@@ -5,7 +5,7 @@
     <th colspan=2>로그인 시도 후 성공 여부 반환</th>
   </tr>
   <tr>
-    <td>URL</td><td>/members/login</td>
+    <td>URI</td><td>/members/login</td>
   </tr>
   <tr>
     <td>메서드</td><td>POST</td>
@@ -46,7 +46,7 @@
     <th colspan=2>신규 사용자 정보를 받아 DB에 저장 후 성공 여부 반환</th>
   </tr>
   <tr>
-    <td>URL</td><td>/members</td>
+    <td>URI</td><td>/members</td>
   </tr>
   <tr>
     <td>메서드</td><td>POST</td>
@@ -88,7 +88,7 @@
     <th colspan=2>로그인한 회원 정보 요청</th>
   </tr>
   <tr>
-    <td>URL</td><td>/members/my-info</td>
+    <td>URI</td><td>/members/my-info</td>
   </tr>
   <tr>
     <td>메서드</td><td>GET</td>
@@ -119,7 +119,7 @@
     <th colspan=2>사용자 정보를 변경 후 성공 여부 반환</th>
   </tr>
   <tr>
-    <td>URL</td><td>/members/my-info</td>
+    <td>URI</td><td>/members/my-info</td>
   </tr>
   <tr>
     <td>메서드</td><td>PATCH</td>
@@ -151,7 +151,7 @@
     <th colspan=2>조건에 맞는 상품 정보를 읽어온다</th>
   </tr>
   <tr>
-    <td>URL</td><td>/items</td>
+    <td>URI</td><td>/items</td>
   </tr>
   <tr>
     <td>메서드</td><td>GET</td>
@@ -204,7 +204,7 @@ items : 아이템 배열 정보
     <th colspan=2>등록된 카테고리와 상품 개수를 보여주기 위해 호출</th>
   </tr>
   <tr>
-    <td>URL</td><td>/category</td>
+    <td>URI</td><td>/category</td>
   </tr>
   <tr>
     <td>메서드</td><td>GET</td>
@@ -256,7 +256,7 @@ items : 카테고리이름과 개수를 응답
     <th colspan=2>상품의 상세내역 확인</th>
   </tr>
   <tr>
-    <td>URL</td><td>/items/product</td>
+    <td>URI</td><td>/items/product</td>
   </tr>
   <tr>
     <td>메서드</td><td>GET</td>
@@ -310,7 +310,7 @@ items : 아이템 배열 정보
     <th colspan=2>사이즈 선택 후 상품을 구매</th>
   </tr>
   <tr>
-    <td>URL</td><td>/items/product</td>
+    <td>URI</td><td>/items/product</td>
   </tr>
   <tr>
     <td>메서드</td><td>POST</td>
@@ -356,7 +356,7 @@ orders : 주문한 상품 배열
     <th colspan=2>상품 내용을 입력받아 등록한다.</th>
   </tr>
   <tr>
-    <td>URL</td><td>/items</td>
+    <td>URI</td><td>/items</td>
   </tr>
   <tr>
     <td>메서드</td><td>POST</td>
@@ -429,7 +429,7 @@ sizeStock : 사이즈별 재고 수량 배열</td>
     <th colspan=2>새로운 카테고리를 등록한다.</th>
   </tr>
   <tr>
-    <td>URL</td><td>/category</td>
+    <td>URI</td><td>/category</td>
   </tr>
   <tr>
     <td>메서드</td><td>POST</td>
