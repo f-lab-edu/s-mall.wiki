@@ -1,21 +1,20 @@
 ## API 목록
-<ul>
-<li><a href="#login">로그인 요청</a></li>
-<li><a href="#registration">회원가입 요청</a></li>
-<li><a href="#member-info">사용자 정보 읽기</a></li>
-<li><a href="#member-info-change">회원 정보 변경</a></li>
-<li><a href="#item-list">상품 리스트 읽기</a></li>
-<li><a href="#category-item-counter">카테고리에 등록된 상품 개수 읽기</a></li>
-<li><a href="#item-detail">선택 상품의 상세 정보 읽기</a></li>
-<li><a href="#buy">구매</a></li>
-<li><a href="#item-registration">상품 등록</a></li>
-</ul>
+
+* [로그인 요청](#로그인-요청) 
+* [회원가입 요청](#회원가입-요청)
+* [사용자 정보 읽기](#사용자-정보-읽기)
+* [회원 정보 변경](#회원-정보-변경)
+* [상품 리스트 읽기](#상품-리스트-읽기)
+* [카테고리에 등록된 상품 개수 읽기](#카테고리에-등록된-상품-개수-읽기)
+* [선택 상품의 상세 정보 읽기](#선택-상품의-상세-정보-읽기)
+* [구매](#구매)
+* [상품 등록](#상품-등록)
 
 <hr/>
 
 ## 로그인 페이지
 ![login](https://user-images.githubusercontent.com/17060341/163912456-24ad1f07-7562-4741-b117-b567e6994c2b.png)
-### <div id="login">로그인 요청 </div>
+### 로그인 요청
 
 <table>
    <tr>
@@ -63,7 +62,7 @@
 
 ## 회원가입 페이지
 ![join](https://user-images.githubusercontent.com/17060341/163913153-0c212da3-36fc-4cf6-a35f-3bcd3b671f2b.png)
-### <div id="registration">회원 가입 요청</div>
+### 회원 가입 요청
 <table>
  <tr>
     <th colspan=2>register(Member)</th>
@@ -111,7 +110,7 @@
 
 ## 마이페이지
 ![myPage](https://user-images.githubusercontent.com/17060341/163913181-6c5f683d-b895-4dae-b3ea-ca07aac28a7a.png)
-### <div id="member-info">사용자 정보 읽기</div>
+### 사용자 정보 읽기
 <table>
    <tr>
     <th colspan=2>getMemberInfo()</th>
@@ -184,7 +183,7 @@
 ## 상품 리스트 페이지
 ![home](https://user-images.githubusercontent.com/17060341/163913220-c238b9da-f0d4-478d-aa47-4e165c59d982.png)
 
-### <div id="item-list">상품 리스트 읽기</div>
+### 상품 리스트 읽기
 <table>
   <tr>
     <th colspan=2>list(pageNo, keyword, orderBy, category)</th>
@@ -240,7 +239,7 @@ items : 아이템 배열 정보
   </td>
 </table>
 
-### <div id="category-item-counter">카테고리에 등록된 상품 개수 읽기</div>
+### 카테고리에 등록된 상품 개수 읽기
 <table>
   <tr>
     <th colspan=2>getCategory(category)</th>
@@ -298,7 +297,7 @@ items : 카테고리이름과 개수를 응답
 ## 상세 목록 조회
 ![detail](https://user-images.githubusercontent.com/17060341/163913253-9e5c64d1-5fa1-42d5-a110-21fa016a577a.png)
 
-### <div id="item-detail">선택 상품의 상세 정보 읽기</div>
+### 선택 상품의 상세 정보 읽기
 <table>
   <tr>
     <th colspan=2>getItem(id)</th>
@@ -355,7 +354,7 @@ items : 아이템 배열 정보
   </td>
 </table>
 
-### <div id="buy">구매</div>
+### 구매
 <table>
   <tr>
     <th colspan=2>buyProduct(orders)</th>
@@ -407,7 +406,7 @@ orders : 주문한 상품 배열
 ## 상품 관리 페이지(관리자 전용)
 ![reg](https://user-images.githubusercontent.com/17060341/163913281-24a64a67-a9c3-4f30-9f9c-66a1983a7186.png)
 
-### <div id="item-registration">상품 등록</div>
+### 상품 등록
 <table>
   <tr>
     <th colspan=2>registerItem(ItemSpec)</th>
