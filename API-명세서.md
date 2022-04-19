@@ -1,8 +1,15 @@
-## <a href="https://ovenapp.io/view/s9dImy0EtGhZLtWVpt5nPa9SQoyRIgoz/rvyMq">로그인 페이지</a> 
-### login(Member) : 로그인 요청
+<hr/>
+
+## 로그인 페이지
+![login](https://user-images.githubusercontent.com/17060341/163912456-24ad1f07-7562-4741-b117-b567e6994c2b.png)
+### 로그인 요청 
+
 <table>
-  <tr>
-    <th colspan=2>로그인 시도 후 성공 여부 반환</th>
+   <tr>
+    <th colspan=2>login(Member)</th>
+  </tr>
+  <tr>    
+    <td colspan=2>로그인 시도 후 성공 여부 반환</td>
   </tr>
   <tr>
     <td>URL</td><td>/members/login</td>
@@ -39,11 +46,17 @@
   </td>
 </table>
 
-## 회원가입 페이지의 회원 가입 요청
-### register(User)
+<hr/>
+
+## 회원가입 페이지
+![join](https://user-images.githubusercontent.com/17060341/163913153-0c212da3-36fc-4cf6-a35f-3bcd3b671f2b.png)
+### 회원 가입 요청
 <table>
+ <tr>
+    <th colspan=2>register(Member)</th>
+  </tr>
   <tr>
-    <th colspan=2>신규 사용자 정보를 받아 DB에 저장 후 성공 여부 반환</th>
+    <td colspan=2>신규 사용자 정보를 받아 DB에 저장 후 성공 여부 반환</td>
   </tr>
   <tr>
     <td>URL</td><td>/members</td>
@@ -81,11 +94,17 @@
   </td>
 </table>
 
+<hr/>
+
 ## 마이페이지
-### getUserInfo()
+![myPage](https://user-images.githubusercontent.com/17060341/163913181-6c5f683d-b895-4dae-b3ea-ca07aac28a7a.png)
+### 사용자 정보 읽기
 <table>
+   <tr>
+    <th colspan=2>getMemberInfo()</th>
+  </tr>
   <tr>
-    <th colspan=2>로그인한 회원 정보 요청</th>
+    <td colspan=2>로그인한 회원정보를 얻기위해 정보 요청</td>
   </tr>
   <tr>
     <td>URL</td><td>/members/my-info</td>
@@ -113,10 +132,13 @@
   </td>
 </table>
 
-### changeInfo(pw)
+### 회원 정보 변경
 <table>
   <tr>
-    <th colspan=2>사용자 정보를 변경 후 성공 여부 반환</th>
+    <th colspan=2>changeInfo(pw)</th>
+  </tr>
+  <tr>
+    <td colspan=2>사용자 정보를 변경 후 성공 여부 반환</td>
   </tr>
   <tr>
     <td>URL</td><td>/members/my-info</td>
@@ -144,11 +166,18 @@
   </td>
 </table>
 
+<hr/>
+
 ## 상품 리스트 페이지
-### list(pageNo, keyword, orderBy, category)
+![home](https://user-images.githubusercontent.com/17060341/163913220-c238b9da-f0d4-478d-aa47-4e165c59d982.png)
+
+### 상품정보 읽기
 <table>
   <tr>
-    <th colspan=2>조건에 맞는 상품 정보를 읽어온다</th>
+    <th colspan=2>list(pageNo, keyword, orderBy, category)</th>
+  </tr>
+  <tr>
+    <td colspan=2>처음 홈에 보여주고, 검색(키워드/카테고리)을 위한 상품 정보 읽기</td>
   </tr>
   <tr>
     <td>URL</td><td>/items</td>
@@ -198,10 +227,13 @@ items : 아이템 배열 정보
   </td>
 </table>
 
-### getCategory(category)
+### 카테고리 상품 개수 읽기
 <table>
   <tr>
-    <th colspan=2>등록된 카테고리와 상품 개수를 보여주기 위해 호출</th>
+    <th colspan=2>getCategory(category)</th>
+  </tr>
+  <tr>
+    <td colspan=2>등록된 카테고리와 상품 개수를 보여주기 위해 호출</td>
   </tr>
   <tr>
     <td>URL</td><td>/category</td>
@@ -248,12 +280,18 @@ items : 카테고리이름과 개수를 응답
 
 
 
+<hr/>
 
 ## 상세 목록 조회
-### getItem(id)
+![detail](https://user-images.githubusercontent.com/17060341/163913253-9e5c64d1-5fa1-42d5-a110-21fa016a577a.png)
+
+### 선택한 상품의 기본 정보 읽기
 <table>
   <tr>
-    <th colspan=2>상품의 상세내역 확인</th>
+    <th colspan=2>getItem(id)</th>
+  </tr>
+  <tr>
+    <td colspan=2>상품의 상세내역 확인</td>
   </tr>
   <tr>
     <td>URL</td><td>/items/product</td>
@@ -304,10 +342,13 @@ items : 아이템 배열 정보
   </td>
 </table>
 
-### buyProduct(orders)
+### 구매하기
 <table>
   <tr>
-    <th colspan=2>사이즈 선택 후 상품을 구매</th>
+    <th colspan=2>buyProduct(orders)</th>
+  </tr>
+  <tr>
+    <td colspan=2>사이즈 선택 후 상품을 구매</td>
   </tr>
   <tr>
     <td>URL</td><td>/items/product</td>
@@ -348,12 +389,18 @@ orders : 주문한 상품 배열
   </td>
 </table>
 
+<hr/>
 
-## 상품 관리 (관리자만 가능)
-### registerItem(ItemSpec)
+## 상품 관리 페이지(관리자 전용)
+![reg](https://user-images.githubusercontent.com/17060341/163913281-24a64a67-a9c3-4f30-9f9c-66a1983a7186.png)
+
+### 상품 등록
 <table>
   <tr>
-    <th colspan=2>상품 내용을 입력받아 등록한다.</th>
+    <th colspan=2>registerItem(ItemSpec)</th>
+  </tr>
+  <tr>
+    <td colspan=2>상품 내용을 입력받아 등록한다.</td>
   </tr>
   <tr>
     <td>URL</td><td>/items</td>
@@ -424,7 +471,9 @@ sizeStock : 사이즈별 재고 수량 배열</td>
 </table>
 
 ### registerCategory(parentCategory, categoryName)
+*** 제거
 <table>
+
   <tr>
     <th colspan=2>새로운 카테고리를 등록한다.</th>
   </tr>
