@@ -354,7 +354,7 @@ items : 아이템 배열 정보
   </td>
 </table>
 
-### 구매
+### <div id="buy">구매</div>
 <table>
   <tr>
     <th colspan=2>buyProduct(orders)</th>
