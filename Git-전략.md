@@ -1,7 +1,7 @@
 ![git전략](https://user-images.githubusercontent.com/17060341/164006379-1321f179-3df3-42f9-81a6-194df74d8046.png)
 
 ***
-###  브랜치는 master, develop, feature 3가지의 브랜치를 갖는다.
+###  브랜치는 다음 3가지를 갖는다.
 <ul>
 <li>master</li>
 <ul><li>최종적으로 배포되는 브랜치</li></ul>
