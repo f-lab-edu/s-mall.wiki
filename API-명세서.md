@@ -17,11 +17,8 @@
 ### 로그인 요청
 
 <table>
-   <tr>
-    <th colspan=2>login(Member)</th>
-  </tr>
   <tr>    
-    <td colspan=2>로그인 시도 후 성공 여부 반환</td>
+    <th colspan=2>로그인 시도 후 성공 여부 반환</th>
   </tr>
   <tr>
     <td>URL</td><td>/members/login</td>
