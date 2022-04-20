@@ -64,11 +64,8 @@
 ![join](https://user-images.githubusercontent.com/17060341/163913153-0c212da3-36fc-4cf6-a35f-3bcd3b671f2b.png)
 ### 회원 가입 요청
 <table>
- <tr>
-    <th colspan=2>register(Member)</th>
-  </tr>
   <tr>
-    <td colspan=2>신규 사용자 정보를 받아 DB에 저장 후 성공 여부 반환</td>
+    <th colspan=2>신규 사용자 정보를 받아 DB에 저장 후 성공 여부 반환</th>
   </tr>
   <tr>
     <td>URL</td><td>/members</td>
@@ -112,11 +109,8 @@
 ![myPage](https://user-images.githubusercontent.com/17060341/163913181-6c5f683d-b895-4dae-b3ea-ca07aac28a7a.png)
 ### 사용자 정보 읽기
 <table>
-   <tr>
-    <th colspan=2>getMemberInfo()</th>
-  </tr>
   <tr>
-    <td colspan=2>로그인한 회원정보를 얻기위해 정보 요청</td>
+    <th colspan=2>로그인한 회원정보를 얻기위해 정보 요청</th>
   </tr>
   <tr>
     <td>URL</td><td>/members/my-info</td>
@@ -147,10 +141,7 @@
 ### <div id="member-info-change">회원 정보 변경</div>
 <table>
   <tr>
-    <th colspan=2>changeInfo(pw)</th>
-  </tr>
-  <tr>
-    <td colspan=2>사용자 정보를 변경 후 성공 여부 반환</td>
+    <th colspan=2>사용자 정보를 변경 후 성공 여부 반환</th>
   </tr>
   <tr>
     <td>URL</td><td>/members/my-info</td>
@@ -186,10 +177,7 @@
 ### 상품 리스트 읽기
 <table>
   <tr>
-    <th colspan=2>list(pageNo, keyword, orderBy, category)</th>
-  </tr>
-  <tr>
-    <td colspan=2>처음 홈에 보여주고, 검색(키워드/카테고리)을 위한 상품 정보 읽기</td>
+    <th colspan=2>처음 홈에 보여주고, 검색(키워드/카테고리)을 위한 상품 정보 읽기</th>
   </tr>
   <tr>
     <td>URL</td><td>/items</td>
@@ -242,10 +230,7 @@ items : 아이템 배열 정보
 ### 카테고리에 등록된 상품 개수 읽기
 <table>
   <tr>
-    <th colspan=2>getCategory(category)</th>
-  </tr>
-  <tr>
-    <td colspan=2>등록된 카테고리와 상품 개수를 보여주기 위해 호출</td>
+    <th colspan=2>등록된 카테고리와 상품 개수를 보여주기 위해 호출</th>
   </tr>
   <tr>
     <td>URL</td><td>/category</td>
@@ -300,10 +285,7 @@ items : 카테고리이름과 개수를 응답
 ### 선택 상품의 상세 정보 읽기
 <table>
   <tr>
-    <th colspan=2>getItem(id)</th>
-  </tr>
-  <tr>
-    <td colspan=2>상품의 상세내역 확인</td>
+    <th colspan=2>상품의 상세내역 확인</th>
   </tr>
   <tr>
     <td>URL</td><td>/items/product</td>
@@ -357,10 +339,7 @@ items : 아이템 배열 정보
 ### <div id="buy">구매</div>
 <table>
   <tr>
-    <th colspan=2>buyProduct(orders)</th>
-  </tr>
-  <tr>
-    <td colspan=2>사이즈 선택 후 상품을 구매</td>
+    <th colspan=2>사이즈 선택 후 상품을 구매</th>
   </tr>
   <tr>
     <td>URL</td><td>/items/product</td>
@@ -409,10 +388,7 @@ orders : 주문한 상품 배열
 ### 상품 등록
 <table>
   <tr>
-    <th colspan=2>registerItem(ItemSpec)</th>
-  </tr>
-  <tr>
-    <td colspan=2>상품 내용을 입력받아 등록한다.</td>
+    <th colspan=2>상품 내용을 입력받아 등록한다.</th>
   </tr>
   <tr>
     <td>URL</td><td>/items</td>
@@ -482,44 +458,3 @@ sizeStock : 사이즈별 재고 수량 배열</td>
   </td>
 </table>
 
-### registerCategory(parentCategory, categoryName)
-*** 제거
-<table>
-
-  <tr>
-    <th colspan=2>새로운 카테고리를 등록한다.</th>
-  </tr>
-  <tr>
-    <td>URL</td><td>/category</td>
-  </tr>
-  <tr>
-    <td>메서드</td><td>POST</td>
-  </tr>
-  <td>request</td>
-  <td>
-    <table>
-      <tr>
-        <td>parentCategory : 상위 카테고리 이름</td> <td>기 등록된 카테고리</td>
-      </tr>
-      <tr>
-        <td>categoryName : 등록할 카테고리 이름</td> <td></td>
-      </tr>
-  </td>
-
-  <tr>
-    <td>response</td> 
-    <td></td>
-  </tr>
-   <tr>
-    <td>상태 코드</td>
-  <td>
-    <table>
-      <tr>
-        <td>성공</td> <td>200 OK</td>
-      </tr>
-      <tr>
-        <td>실패</td><td> 400 Bad Request </td>
-      </tr>
-    </table>
-  </td>
-</table>
