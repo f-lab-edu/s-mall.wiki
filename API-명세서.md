@@ -119,7 +119,14 @@
   <td>
 
   <tr>
-    <td>response</td> <td>회원 ID (기타 부가정보는 구현사항에서 제외)</td>
+    <td>response</td> 
+<td> 
+<table> 
+<tr> <td>Element</td><td>Type</td><td>Description</td> </tr>
+<tr> <td>id</td><td>String</td><td>회원 식별 ID</td> </tr> 
+<tr> <td>userId</td><td>String</td><td>회원이 등록한 USERID (기타 부가정보는 구현사항에서 제외)</td> </tr> 
+</table> 
+</td>
   </tr>
    <tr>
     <td>상태 코드</td>
@@ -201,13 +208,13 @@
   <tr>
     <td>response</td> 
 <td>
-items : 아이템 배열 정보
-<ul>
-<li>itemId : 상품 식별 아이디</li>
-<li>name : 상품명</li>
-<li>price : 상품 가격</li>
-<li>thumbNail : 썸네일 이미지</li>
-</ul>
+<table> 
+<tr> <td>Element</td><td>Type</td><td>Description</td> </tr>
+<tr> <td>itemId</td><td>Number</td><td>상품 식별 ID</td> </tr> 
+<tr> <td>name</td><td>String</td><td>상품명</td> </tr> 
+<tr> <td>price</td><td>Number</td><td>상품 가격</td> </tr> 
+<tr> <td>thumbNail</td><td>String</td><td>상품 썸네일이미지 경로</td> </tr> 
+</table> 
 </td>
   </tr>
    <tr>
@@ -247,13 +254,13 @@ items : 아이템 배열 정보
   <tr>
     <td>response</td> 
 <td>
-items : 카테고리이름과 개수를 응답
-<ul>
-<li>categoryID: 카테고리 ID</li>
-<li>parentCategoryID: 상위 카테고리 ID</li>
-<li>categoryName : 카테고리 이름</li>
-<li>categoryCount : 카테고리 상품 개수</li>
-</ul>
+<table> 
+<tr> <td>Element</td><td>Type</td><td>Description</td> </tr>
+<tr> <td>categoryId</td><td>Number</td><td>카테고리 ID</td> </tr> 
+<tr> <td>parentCategoryId</td><td>Number</td><td>상위 카테고리 ID</td> </tr> 
+<tr> <td>categoryName</td><td>String</td><td>카테고리명</td> </tr> 
+<tr> <td>categoryItemCount</td><td>Number</td><td>카테고리에 속하는 상품 개수</td> </tr> 
+</table>
 </td>
   </tr>
    <tr>
@@ -302,21 +309,17 @@ items : 카테고리이름과 개수를 응답
   <tr>
     <td>response</td> 
 <td>
-items : 아이템 배열 정보
-<ul>
-<li>itemNameKr : 상품 이름</li>
-<li>itemNameEn : 상품 영어 이름</li>
-<li>gender : 성별</li>
-<li>price : 가격</li>
-<li>sizeStock : 사이즈별 재고 수량 배열
-  <ul>
-    <li>size : 사이즈</li>
-    <li>stockCount : 재고수량</li>
-  </ul>
-</li>
-<li>category : 해당 상품의 카테고리</li>
-<li>images : 등록된 상품 이미지들 배열</li>
-</ul>
+<table> 
+<tr> <td>Element</td><td>Type</td><td>Description</td> </tr>
+<tr> <td>itemNameKr</td><td>String</td><td>상품명</td> </tr> 
+<tr> <td>itemNameEn</td><td>String</td><td>상품영문명</td> </tr> 
+<tr> <td>gender</td><td>String</td><td>성별</td> </tr> 
+<tr> <td>price</td><td>Number</td><td>상품 가격</td> </tr> 
+<tr> <td>category</td><td>String</td><td>해당 상품이 속하는 카테고리</td> </tr> 
+<tr> <td>itemImages</td><td>Object</td><td>상품의 이미지들의 파일명</td> </tr> 
+<tr> <td>itemDetail</td><td>Object</td><td>상품의 사이즈 및 재고수량 </td> </tr> 
+
+</table>
 </td>
   </tr>
    <tr>
