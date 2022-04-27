@@ -11,7 +11,7 @@
 * 연결 테이블은 "A 테이블명, B 테이블명을 언더바(_)로 연결한다"는 기준을 가지고 명명한다.
 
 ## PK 설정
-* auto_increment
+* auto_increment PK를 사용한 이유..
 
 ## 관계 설정
 * category : 소카테고리에 대한 정보를 표현하는 subcategory 테이블을 가지는 것보다 category 테이블을 1:n 자기 참조 관계로 표현하는 것이 적합하다고 판단.
