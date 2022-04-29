@@ -13,7 +13,9 @@
 <ul><li> 기능 구현이 완료되면 pull request를 보내 팀원간 협의한 후 develop 브랜치에 머지한다.
 </ul>
 
+
 ***
+
 <div font-size="20"><b>브랜치 전략의 선정 이유</b></div>
 * 각 이슈 별로 pull request를 통해 리뷰를 받고 develop로 병합되 리뷰의 단위가 명확해진다.
 * develop에서 전체적인 테스트를 거치고 master 브랜치로 머지가 되어 master는 신뢰할 수 있게 된다.
