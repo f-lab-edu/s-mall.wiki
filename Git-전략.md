@@ -2,7 +2,7 @@
 
 ***
 
-<div font-size="20"><b>브랜치는 다음 3가지를 갖는다.</b></div>
+<div font-size="20"><b>브랜치는 다음 3가지를 갖는다.</b></div><br/>
 <ul>
 <li>master</li>
 <ul><li>최종적으로 배포되는 브랜치</li></ul>
@@ -16,11 +16,11 @@
 
 ***
 
-<div font-size="20"><b>브랜치 전략의 선정 이유</b></div>
+<div font-size="20"><b>브랜치 전략의 선정 이유</b></div><br/>
 
 * 일반적으로 사용되는 develop 브랜치로 feature가 병합될 경우 테스트 서버로 자동으로 전달되고 검토 후 master로 병합되는 프로세스를 가지는 간단한 방법
 
-<div font-size="20"><b>선택 브랜치 전략 장점</b></div>
+<div font-size="20"><b>선택 브랜치 전략 장점</b></div><br/>
 
 > 1. 각 이슈 별로 pull request를 통해 리뷰를 받고 develop로 병합되 리뷰의 단위가 명확해진다.
 > 2. develop에서 전체적인 테스트를 거치고 master 브랜치로 머지가 되어 master는 신뢰할 수 있게 된다.
