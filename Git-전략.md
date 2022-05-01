@@ -18,6 +18,10 @@
 
 <div font-size="20"><b>브랜치 전략의 선정 이유</b></div>
 
-* 각 이슈 별로 pull request를 통해 리뷰를 받고 develop로 병합되 리뷰의 단위가 명확해진다.
-* develop에서 전체적인 테스트를 거치고 master 브랜치로 머지가 되어 master는 신뢰할 수 있게 된다.
-* master, develop, release, hotfix, feature를 갖는 Git Flow에서 테스트를 위한 release 브랜치 기능을 develop에서 같 이 처리할 수 있도록 하였고 갑작스런 버그 발생에 대처하는 hotfix 브랜치는 학습이 목표인 프로젝트 목적상 없어도 된다고 판단하여 제거하고 master, develop, feature 세개의 브랜치로 나누는 전략을 선택하였다.
+* 일반적으로 사용되는 develop 브랜치로 feature가 병합될 경우 테스트 서버로 자동으로 전달되고 검토 후 master로 병합되는 프로세스를 가지는 간단한 방법
+
+<div font-size="20"><b>선택 브랜치 전략 장점</b></div>
+
+> 1. 각 이슈 별로 pull request를 통해 리뷰를 받고 develop로 병합되 리뷰의 단위가 명확해진다.
+> 2. develop에서 전체적인 테스트를 거치고 master 브랜치로 머지가 되어 master는 신뢰할 수 있게 된다.
+
