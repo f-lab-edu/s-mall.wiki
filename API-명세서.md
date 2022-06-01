@@ -400,10 +400,10 @@ orders : 주문한 상품 배열
   <td>
     <table>
       <tr>
-        <td>itemNameKr : 상품 이름</td> <td></td>
+        <td>itemName : 상품명(기본) </td> <td></td>
       </tr>
       <tr>
-        <td>itemNameEn : 상품 영어 이름</td> <td></td>
+        <td>itemNameEn : 상품명(영문) </td> <td></td>
       </tr>
       <tr>
         <td>gender : 성별</td> <td>C, M, F 둘중 하나의 값</td>
