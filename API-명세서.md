@@ -315,7 +315,7 @@
 <tr> <td>itemNameEn</td><td>String</td><td>상품영문명</td> </tr> 
 <tr> <td>gender</td><td>String</td><td>성별</td> </tr> 
 <tr> <td>price</td><td>Number</td><td>상품 가격</td> </tr> 
-<tr> <td>category</td><td>String</td><td>해당 상품이 속하는 카테고리</td> </tr> 
+<tr> <td>category</td><td>Object</td><td>해당 상품이 속하는 카테고리</td> </tr> 
 <tr> <td>itemImages</td><td>Object</td><td>상품의 이미지들의 파일명</td> </tr> 
 <tr> <td>itemDetail</td><td>Object</td><td>상품의 사이즈 및 재고수량 </td> </tr> 
 
