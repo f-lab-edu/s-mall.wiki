@@ -1,6 +1,5 @@
 ## DB Model
-
-![DB](https://user-images.githubusercontent.com/89616237/165423272-9b1d8f08-ad46-4a0c-8cff-591dcedb8100.png)
+![합본](https://user-images.githubusercontent.com/89616237/175033182-83310584-6ce0-4533-b2b3-48b87b250e95.png)
 
 
 <hr/>
